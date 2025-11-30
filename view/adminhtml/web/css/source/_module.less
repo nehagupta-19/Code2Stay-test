@@ -1,0 +1,191 @@
+.follow-up-date-modal .modal-inner-wrap {
+    width: 500px;
+}
+
+.follow-up-modal-content {
+    padding: 20px;
+}
+
+.follow-up-modal-content .admin__field {
+    margin-bottom: 20px;
+}
+
+.follow-up-modal-content .admin__field-label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.follow-up-modal-content .admin__field-control {
+    position: relative;
+}
+
+.follow-up-modal-content .admin__control-text {
+    width: 100%;
+    padding: 8px 35px 8px 12px;
+    border: 1px solid #c2c2c2;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.follow-up-modal-content .admin__control-text:focus {
+    border-color: #1979c3;
+    outline: none;
+}
+
+/* Calendar Icon */
+.follow-up-modal-content .ui-datepicker-trigger {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    padding: 0;
+}
+
+.follow-up-modal-content .ui-datepicker-trigger:after {
+    content: '\e612';
+    font-family: 'Admin Icons';
+    font-size: 18px;
+    color: #514943;
+}
+
+/* Datepicker UI */
+#ui-datepicker-div {
+    z-index: 1011 !important;
+        top: 30% !important;
+}
+ 
+.ui-datepicker {
+    z-index: 1011 !important;
+    background: #fff;
+    border: 1px solid #c2c2c2;
+    padding: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.ui-datepicker-header {
+    background: #1979c3;
+    color: #fff;
+    padding: 10px;
+    margin: -10px -10px 10px -10px;
+    border-radius: 3px 3px 0 0;
+}
+
+.ui-datepicker-title {
+    text-align: center;
+    font-weight: 600;
+}
+
+.ui-datepicker-title select {
+    background: #fff;
+    border: 1px solid #c2c2c2;
+    padding: 5px;
+    margin: 0 5px;
+    border-radius: 3px;
+}
+
+.ui-datepicker-prev,
+.ui-datepicker-next {
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    padding: 5px;
+}
+
+.ui-datepicker-prev {
+    left: 10px;
+}
+
+.ui-datepicker-next {
+    right: 10px;
+}
+
+.ui-datepicker table {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.ui-datepicker th {
+    text-align: center;
+    font-weight: 600;
+    padding: 5px;
+    color: #514943;
+}
+
+.ui-datepicker td {
+    text-align: center;
+    padding: 2px;
+}
+
+.ui-datepicker td a {
+    display: block;
+    padding: 8px;
+    text-decoration: none;
+    color: #333;
+    border-radius: 3px;
+}
+
+.ui-datepicker td a:hover {
+    background: #e3f2fd;
+    color: #1979c3;
+}
+
+.ui-datepicker td a.ui-state-active {
+    background: #1979c3;
+    color: #fff;
+    font-weight: 600;
+}
+
+.ui-datepicker-today a {
+    background: #f0f0f0 !important;
+}
+
+.ui-datepicker-buttonpane {
+    border-top: 1px solid #e3e3e3;
+    margin-top: 10px;
+    padding-top: 10px;
+    text-align: center;
+}
+
+.ui-datepicker-buttonpane button {
+    background: #1979c3;
+    border: none;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 3px;
+    cursor: pointer;
+    margin: 0 5px;
+}
+
+.ui-datepicker-buttonpane button:hover {
+    background: #146098;
+}
+
+/* Mass Actions */
+.mass-actions-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.mass-actions-label {
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+/* Ensure modal is on top */
+.modal-popup.follow-up-date-modal {
+    z-index: 1000;
+}
+
+.modal-popup.follow-up-date-modal .modal-inner-wrap {
+    z-index: 1001;
+}
+
+.modals-overlay {
+    z-index: 999;
+}

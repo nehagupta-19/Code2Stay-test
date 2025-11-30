@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Vendor. All rights reserved.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <!-- Resource Model -->
+    <preference for="Vendor\Test\Api\Data\ItemInterface" type="Vendor\Test\Model\Item" />
+    <preference for="Vendor\Test\Api\ItemRepositoryInterface" type="Vendor\Test\Model\ItemRepository" />
+    
+    <!-- Factories -->
+    <type name="Vendor\Test\Api\Data\ItemInterfaceFactory">
+        <arguments>
+            <argument name="instanceName" xsi:type="string">Vendor\Test\Api\Data\ItemInterface</argument>
+        </arguments>
+    </type>
+    
+    <!-- Virtual Types for Grid Collection -->
+    <virtualType name="Vendor\Test\Model\ResourceModel\Item\Grid\Collection" type="Magento\Framework\View\Element\UiComponent\DataProvider\SearchResult">
+        <arguments>
+            <argument name="mainTable" xsi:type="string">vendor_test_items</argument>
+            <argument name="resourceModel" xsi:type="string">Vendor\Test\Model\ResourceModel\Item</argument>
+        </arguments>
+    </virtualType>
+    
+    <!-- Data Provider -->
+    <type name="Magento\Framework\View\Element\UiComponent\DataProvider\CollectionFactory">
+        <arguments>
+            <argument name="collections" xsi:type="array">
+                <item name="vendor_test_items_listing_data_source" xsi:type="string">Vendor\Test\Model\ResourceModel\Item\Grid\Collection</item>
+            </argument>
+        </arguments>
+    </type>
+</config>

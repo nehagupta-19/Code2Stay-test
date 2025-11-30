@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Vendor. All rights reserved.
+ */
+-->
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="vendor_test_items" resource="default" engine="innodb" comment="Vendor Test Items Table">
+        <column xsi:type="int" name="entity_id" unsigned="true" nullable="false" identity="true" comment="Entity ID"/>
+        <column xsi:type="varchar" name="subject" nullable="true" length="255" comment="Subject"/>
+        <column xsi:type="varchar" name="requester" nullable="true" length="255" comment="Requester"/>
+        <column xsi:type="varchar" name="assignee" nullable="true" length="255" comment="Assignee"/>
+        <column xsi:type="varchar" name="category" nullable="true" length="100" comment="Category"/>
+        <column xsi:type="varchar" name="priority" nullable="true" length="50" comment="Priority"/>
+        <column xsi:type="varchar" name="status" nullable="true" length="100" comment="Status"/>
+        <column xsi:type="varchar" name="work_effort" nullable="true" length="50" comment="Work Effort"/>
+        <column xsi:type="date" name="deadline_from" nullable="true" comment="Deadline From"/>
+        <column xsi:type="date" name="deadline_to" nullable="true" comment="Deadline To"/>
+        <column xsi:type="date" name="follow_up_date" nullable="true" comment="Follow Up Date"/>
+        <column xsi:type="timestamp" name="created_at" on_update="false" nullable="false" default="CURRENT_TIMESTAMP" comment="Created At"/>
+        <column xsi:type="timestamp" name="updated_at" on_update="true" nullable="false" default="CURRENT_TIMESTAMP" comment="Updated At"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="entity_id"/>
+        </constraint>
+        <index referenceId="VENDOR_TEST_ITEMS_SUBJECT" indexType="fulltext">
+            <column name="subject"/>
+        </index>
+    </table>
+</schema>

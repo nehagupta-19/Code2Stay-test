@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Vendor. All rights reserved.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="Vendor_Test::items" title="Projects &amp; Support" module="Vendor_Test" sortOrder="10" resource="Vendor_Test::items"/>
+        <add id="Vendor_Test::items_list" title="Manage Items" module="Vendor_Test" sortOrder="10" action="vendor_test/items/index" resource="Vendor_Test::items" parent="Vendor_Test::items"/>
+    </menu>
+</config>
